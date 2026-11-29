@@ -1,0 +1,10 @@
+47 frames sampled from 279 total
+yolo11n.pt original: 0.11s/frame
+yolo11n.pt dark: 0.11s/frame
+yolo11n.pt blur: 0.11s/frame
+yolo11n.pt noise: 0.11s/frame
+yolo11x.pt original: 2.11s/frame
+yolo11x.pt dark: 2.13s/frame
+yolo11x.pt blur: 2.15s/frame
+yolo11x.pt noise: 2.13s/frame
+done
